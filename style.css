@@ -1,0 +1,167 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg: #0b1020;
+  --panel: #151d30;
+  --panel2: #1c2940;
+  --accent: #728cff;
+  --text: #f3f5ff;
+  --muted: #9aa8c2;
+  --border: #293650;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+}
+
+.header {
+  padding: 22px 18px;
+  background: #111a2c;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.header h1 {
+  font-size: 23px;
+  color: #91a7ff;
+}
+
+.header span {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+main {
+  width: min(100% - 28px, 850px);
+  margin: 24px auto;
+}
+
+section {
+  margin-bottom: 22px;
+}
+
+h2 {
+  font-size: 19px;
+  margin-bottom: 15px;
+}
+
+.welcome {
+  padding: 25px 20px;
+  border: 1px solid #40518b;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #25396b, #17223d);
+}
+
+.welcome h2 {
+  font-size: 25px;
+}
+
+.welcome p {
+  color: #c3cce4;
+  line-height: 1.6;
+}
+
+.agents {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.agent {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 17px 13px;
+}
+
+.agent .emoji {
+  font-size: 27px;
+  margin-bottom: 10px;
+}
+
+.agent h3 {
+  font-size: 15px;
+  margin-bottom: 6px;
+}
+
+.agent p {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.workspace {
+  padding: 19px;
+  border: 1px solid var(--border);
+  background: var(--panel);
+  border-radius: 17px;
+}
+
+textarea {
+  width: 100%;
+  min-height: 115px;
+  resize: vertical;
+  padding: 14px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: #0d1526;
+  color: white;
+  font: inherit;
+  font-size: 14px;
+  outline: none;
+}
+
+textarea:focus {
+  border-color: var(--accent);
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 12px;
+  background: var(--accent);
+  color: white;
+  border: none;
+  border-radius: 11px;
+  font-weight: bold;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+#result, #approvals {
+  margin-top: 14px;
+  padding: 14px;
+  border-radius: 11px;
+  background: var(--panel2);
+  color: var(--muted);
+  line-height: 1.5;
+  font-size: 14px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px 10px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+@media (min-width: 600px) {
+  .agents {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
